@@ -1,0 +1,19 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private notes
+private/
+drafts/
+*.docx
+*.pdf
+*.xlsx
+*.pbix
+
+# Environment/secrets
+.env
+*.env
+secrets/
+credentials/
