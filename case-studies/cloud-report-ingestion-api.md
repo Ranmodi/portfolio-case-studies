@@ -110,3 +110,9 @@ The public version excludes:
 - Client data;
 - Provider-specific confidential details;
 - Production reports.
+
+---
+
+## BI Platform V2 Evolution
+
+After the initial ingestion platform, the project evolved into a foundation for a self-service BI platform with API, worker, semantic mart, RBAC, dashboard builder and query engine roadmap.
